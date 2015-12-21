@@ -1,4 +1,3 @@
-# Features Supported
 
 The `TestablePage` provides a number of ways that you can interact with your web application to be able to verify functionality.
 
@@ -10,5 +9,16 @@ Additionally, the Request, Response, and Session properties of the TestablePage 
 
 ## Fire Page Events
 
+Web Forms code is typically written as modifications or additions to the four standard Page events: `Init`, `Load`, `PreRender` and `Unload`.  You can trigger these events and pass in your own collection of event arguments with the `FireEvent` method.
 
- 
+## Inspect Rendered HTML
+
+At any time you can call the `RenderHTML` method to return the HTML that the page would create.  This method executes the Render method that the Page would normally execute when delivering content to the requesting client.
+
+## Detect if testing is enabled
+
+Use the `IsTestingEnabled` property to inspect if the HttpContext is missing, which would indicate that the page is running in a test.
+
+## Marker added to HTML output
+
+An HTML comment is added to the end of the rendered Page content that indicates the content was rendered by a testable web page.
