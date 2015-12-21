@@ -19,3 +19,5 @@ For each Page that you want to test, edit the code-behind in the `.aspx.cs` or `
     public class _Default : TestablePage {
     }
 
+The TestablePage class inherits from `Page` and will provide the same interface to your web application that it was expecting.  Additionally, no additional code is activated if there is an HttpContext present when the page class is constructed.
+
