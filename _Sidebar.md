@@ -5,3 +5,4 @@
   - [[Test Frameworks]]
   - [[Your First Test]]
   - [[Mocking]]
+  - [[Working with a base class]]
