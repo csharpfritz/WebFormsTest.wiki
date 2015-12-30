@@ -1,5 +1,6 @@
 - [[Getting Started|Home]]
   - [[Features Supported]]
+  - [[Limitations]]
   - [[Feature Roadmap]]
 - [[Writing Tests]]
   - [[Test Frameworks]]
