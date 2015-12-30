@@ -2,4 +2,12 @@ WebFormsTest is designed to support any unit test framework in the .NET ecosyste
 
 The typical unit test suite configuration involves a web application that will be tested and a standard class library project that will host the fixtures that will exercise the application code.  In Visual Studio, this configuration can be achieved by:
 
-1.  
+*  Add a new test project to your solution
+
+![Add new test project](https://raw.githubusercontent.com/csharpfritz/WebFormsTest/docs/doc/AddNewTestProject.png)
+
+*  Choose to add a unit test project to your solution when you create the web project
+
+![New Web Project - Add unit test project](https://github.com/csharpfritz/WebFormsTest/raw/docs/doc/NewWebProject.png)
+
+In both modes, a class library project is created with the MSTest unit test framework enabled.
