@@ -11,3 +11,13 @@ The typical unit test suite configuration involves a web application that will b
 ![New Web Project - Add unit test project](https://github.com/csharpfritz/WebFormsTest/raw/docs/doc/NewWebProject.png)
 
 In both modes, a class library project is created with the MSTest unit test framework enabled.
+
+Next, install the NuGet package for the WebFormsTest harness into BOTH your web application and your test project with this command in the NuGet package management console inside of Visual Studio:
+
+`Install-Package WebFormsTest`
+
+Identify a page in your application that you want to test, and modify the signature of that page's code-behind so that the class inherits from `TestablePage` instead of `Page`
+
+     public class _Default : TestablePage
+
+ Now you can test that page by triggering page-level events or providing your own implementation of HttpContext.
