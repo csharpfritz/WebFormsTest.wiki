@@ -1,1 +1,4 @@
 One of the key interactions with the TestablePage is the ability to provide your own implementation of the HttpContext that the Page references.  This has the potential to have a huge impact for the Page, as you can force in your own information for the Request data without actually having to browse to a web server; Just set the values that you want the page to see.
+
+In practice when writing unit tests, you will want to use a mocking library like [Rhino Mocks](https://hibernatingrhinos.com/oss/rhino-mocks) or [Moq](https://github.com/Moq/moq4).  These libraries allow you to create a new object of an arbitrary type with preset method behaviors and property values.  In the unit tests for the WebFormsTest, we prefer to use the Moq framework and will use this framework in the samples that follow.
+
