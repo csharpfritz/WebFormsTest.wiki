@@ -5,5 +5,6 @@
 - [[Writing Tests]]
   - [[Your First Test]]
   - [[Mocking]]
+  - [[Working with Controls or MasterPages]]
   - [[Working with a base class]]
   - [[Test Frameworks]]
