@@ -1,0 +1,1 @@
+One of the key interactions with the TestablePage is the ability to provide your own implementation of the HttpContext that the Page references.  This has the potential to have a huge impact for the Page, as you can force in your own information for the Request data without actually having to browse to a web server; Just set the values that you want the page to see.
