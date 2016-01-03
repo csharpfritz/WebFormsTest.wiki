@@ -17,8 +17,12 @@ At any time you can call the `RenderHTML` method to return the HTML that the pag
 
 ### Detect if testing is enabled
 
-Use the `IsTestingEnabled` property to inspect if the HttpContext is missing, which would indicate that the page is running in a test.
+Use the `IsInTestMode` property to inspect if the HttpContext is missing, which would indicate that the page is running in a test.  Also, a boolean `true` value will be added to the `HttpContext.Items["IsInTestMode"]` item.
 
 ### Marker added to HTML output
 
 An HTML comment is added to the end of the rendered Page content that indicates the content was rendered by a testable web page.
+
+### Precompile the Web Application on the fly
+
+The `WebApplicationProxy` object can precompile your web application so that you may inspect the controls and masterpages that are effected by the code written into ASPX / ASCX / Masterpage files.
