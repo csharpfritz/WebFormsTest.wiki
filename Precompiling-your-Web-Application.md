@@ -13,7 +13,7 @@ Lets take a look at a sample test to inspect the controls on a default.aspx page
 1.  Create a new web application in Visual Studio with Web Forms.  Be sure to check the box for "Add Unit Tests"
 1.  In the resultant code, install the WebFormsTest harness in both the test and web projects by executing the following command in the package manager console:
 
-    Install-Package WebFormsTest -ProjectName <YOUR PROJECT NAME HERE>
+      `Install-Package WebFormsTest -ProjectName &lt;YOUR PROJECT NAME HERE&gt;`
 
 1.  
 
