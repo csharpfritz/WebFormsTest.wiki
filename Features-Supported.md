@@ -26,3 +26,15 @@ An HTML comment is added to the end of the rendered Page content that indicates 
 ### Precompile the Web Application on the fly
 
 The `WebApplicationProxy` object can precompile your web application so that you may inspect the controls and masterpages that are effected by the code written into ASPX / ASCX / Masterpage files.
+
+### AutoEvents
+
+When you use the `WebApplicationProxy` to precompile and work with your application, pages and controls that are marked with `AutoEventWireup="true"` will have their event handlers automatically connected to the code-behind.
+
+### Page Event Lifecycle
+
+Use the `TestablePage.RunToEvent` method to execute all of the events on a WebForm leading up to the event that you want to stop at.  Then you can perform your tests with the page in the state that you desire.
+
+### Set Page Control State Easily
+
+Configure your pages that you want to test using the fluid API in the `TestablePage.SetPageState` method.  This will allow you to quickly set properties and call methods on any control on your page.
