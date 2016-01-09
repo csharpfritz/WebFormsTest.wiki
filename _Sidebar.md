@@ -5,6 +5,9 @@
 - [[Writing Tests]]
   - [[Your First Test]]
   - [[Mocking]]
+  - [[Precompiling your Web Application]]
   - [[Working with Controls or MasterPages]]
+     - [[Setting control state on a page]]
   - [[Working with a base class]]
   - [[Test Frameworks]]
+
