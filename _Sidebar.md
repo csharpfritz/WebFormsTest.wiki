@@ -7,6 +7,7 @@
   - [[Precompiling your Web Application]]
   - [[Working with Controls or MasterPages]]
      - [[Setting control state on a page]]
+  - [[Testing a WebService]]
   - [[Working with a base class]]
   - [[Test Frameworks]]
 
